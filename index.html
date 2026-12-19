@@ -17,7 +17,7 @@ h1{font-size:1.7rem;line-height:1.25;margin:0 0 4px;text-wrap:balance}
 h2{font-size:1.2rem;margin:34px 0 8px;line-height:1.3;scroll-margin-top:12px}
 h3{font-size:1.02rem;margin:22px 0 4px}
 p,li{max-width:68ch}
-ul{padding-inline-start:1.3em;margin:8px 0}
+ul,ol{padding-inline-start:1.3em;margin:8px 0}
 li{margin:4px 0}
 a{color:var(--acc);text-underline-offset:3px}
 .mut{color:var(--mut)}
@@ -52,11 +52,11 @@ section[dir="rtl"]{text-align:start}
 <div class="box">
 <b>In short</b>
 <ul>
-<li>The app is free. It is supported by ads: a small banner and optional videos that you choose to watch for a bonus.</li>
-<li>Your progress, profile and hand history stay on your device. There are no accounts, passwords or sign-in by e-mail.</li>
+<li>The app is free. It is supported by ads: an occasional ad between steps and an optional video that you choose to watch for a supporter badge.</li>
+<li>Your progress, profile and hand history stay on your device. A free account is optional: if you sign in with Google, a backup of your progress is also kept in the cloud so that you can use it on another device.</li>
 <li>Screenshots you pick for hand analysis are read on your device. They are never uploaded.</li>
 <li>Community hands are public. Only what you choose to publish is shared: the hand, your note, your nickname or "Anonymous", ratings and comments.</li>
-<li>Public live tables (optional) use play-money chips only. Your nickname, avatar and a random anonymous device ID are sent to our game server, and the other players at your table see your nickname and avatar.</li>
+<li>Live tables (optional, public or private with a code) use play-money chips only. Your nickname, avatar and a random anonymous device ID are sent to our game server, and the other players at your table see your nickname and avatar. You can report or block a player.</li>
 <li>We do not sell personal data. The app is for ages 18 and over. It is for learning only and has no real-money gambling.</li>
 </ul>
 </div>
@@ -67,9 +67,11 @@ section[dir="rtl"]{text-align:start}
 <li><a href="#e3">Screenshots</a></li>
 <li><a href="#e4">Community hands</a></li>
 <li><a href="#e5">Live tables</a></li>
+<li><a href="#e5b">Free account</a></li>
 <li><a href="#e5a">Ads</a></li>
 <li><a href="#e6">Your choices and rights</a></li>
 <li><a href="#delete">Delete your data</a></li>
+<li><a href="#delete-account">Delete your account</a></li>
 <li><a href="#e8">More about privacy</a></li>
 <li><a href="#terms-en">Terms of use</a></li>
 </ul>
@@ -78,7 +80,7 @@ section[dir="rtl"]{text-align:start}
 <p>"Freeroll Academy · פרירול אקדמי" (the "App") is a free poker learning app run by an independent developer in Israel, referred to here as "Freeroll Academy", "we" or "us". We decide how the data described below is used. You can reach us at <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a>.</p>
 
 <h2 id="e2">2. Data that stays on your device</h2>
-<p>The App keeps these on your device only, in the app's local storage: lessons you finished, points and streak, settings and language, your profile (name, avatar and color), your hand-analysis history and your table statistics. We do not receive this data and cannot see it, except what you choose to send by using community hands (section 4) or live tables (section 5), such as your nickname and avatar. It is removed when you clear the app's data, use "Delete all data on this device" in the App, or uninstall the App.</p>
+<p>The App keeps these on your device only, in the app's local storage: lessons you finished, points and streak, settings and language, your profile (name, avatar and color), your hand-analysis history and your table statistics. We do not receive this data and cannot see it, except what you choose to send by using community hands (section 4), live tables (section 5) or a free account (section 6), such as your nickname and avatar. It is removed when you clear the app's data, use "Delete all data on this device" in the App, or uninstall the App.</p>
 <p>The "backup code" feature creates a code on your screen so that you can move your progress to another device yourself. We never see that code.</p>
 
 <h2 id="e3">3. Screenshots and hand analysis</h2>
@@ -97,46 +99,83 @@ section[dir="rtl"]{text-align:start}
 <h3>What other people see</h3>
 <p>Anything you publish can be seen by every user of the App. Do not write personal details (real name, phone number, address, social media accounts), names of other players, or links. Content that breaks the <a href="#terms-en">community rules</a> may be hidden or removed.</p>
 <h3>Technical data</h3>
-<p>As our service provider, Google receives technical data when the App connects, such as your IP address, device and app information and request logs, so that the service works and stays secure. See the Google links in section 9.</p>
+<p>As our service provider, Google receives technical data when the App connects, such as your IP address, device and app information and request logs, so that the service works and stays secure. See the Google links in section 11.</p>
 
 <h2 id="e5">5. Live tables (optional)</h2>
-<p>If you open "Public tables", the App connects over an encrypted connection (HTTPS and WSS) to a game server that we run on Cloudflare Workers (Cloudflare, Inc.). Live tables use play-money chips only. They have no cash value and cannot be bought, sold or withdrawn.</p>
+<p>If you open "Public tables" or a private room, the App connects over an encrypted connection (HTTPS and WSS) to a game server that we run on Cloudflare Workers (Cloudflare, Inc.). Live tables use play-money chips only. They have no cash value and cannot be bought, sold or withdrawn.</p>
 <h3>What is sent and stored</h3>
 <ul>
 <li>Your nickname, avatar and color. They come from your profile on the device. If you have not set a nickname, the App picks one like "Player123". Names that contain offensive words are replaced automatically.</li>
 <li>A random anonymous device ID. It is created the first time you open live tables, kept on your device and separate from the community ID in section 4. It identifies your seat so that you can reconnect to the same table. It is not connected to your name, e-mail or phone number.</li>
 <li>Your actions at the table (fold, check, call, raise, sit out, leave) and your chips.</li>
-<li>Technical data, such as your IP address. The server uses it only to limit how many connections one address can open. It is not written to the table's stored data.</li>
+<li>If you create or join a private room: the room code you typed or created. The code is the only thing that lets people in, so share it only with people you want at the table. Private rooms are not listed anywhere, may have bots turned off, and are deleted when everyone has left or after 30 minutes with nobody seated.</li>
+<li>Reports from other players (see "Reports and blocking" below), if there are any.</li>
+<li>Technical data, such as your IP address. The server uses it only to limit how many connections one address can open (and how many private rooms one address can create), and to count reports. It is not written to the table's stored data.</li>
 </ul>
 <p>The server keeps a table's state (seats, nicknames, chips and the current hand) only while at least one real player is seated, so that a short disconnection does not end your hand. When the last real player leaves, that state is deleted. We do not keep a history of hands on the server. The hands you play are saved only on your device, in your hand history.</p>
 <h3>What other players see</h3>
 <p>Players at the same table see your nickname, avatar, chip count and actions, and your cards at showdown when the rules of the game reveal them. There is no chat. Please do not use your real name or other personal details as a nickname. Cards are dealt and kept on the server, and no player receives another player's hidden cards. Empty seats can be filled by bots, which are always labeled "BOT".</p>
+<h3>Reports and blocking</h3>
+<p>At a live table you can tap another real player and report their nickname or behavior, or block them. A block is stored only on your device (as that player's random public table ID, up to 100 players), hides their nickname from you, and is never sent to us. A report is sent to the game server together with the reason you chose. To count each reporter once, the server stores a salted one-way hash of the reporter's IP address (never the address itself) next to the report. Reports are kept for up to 24 hours. When two different players report the same player, that player's nickname is replaced with a generic one. When three do, the player is removed from the table and cannot sit at any table for 1 hour (the temporary block is kept as a salted hash too). This is automatic. We do not read chats, because there is no chat, and no person looks at your reports unless you write to us.</p>
 <h3>Service provider</h3>
-<p>Cloudflare runs the connection for us as our service provider and may process technical data, such as IP addresses and request logs, in several countries. See the Cloudflare link in section 9.</p>
+<p>Cloudflare runs the connection for us as our service provider and may process technical data, such as IP addresses and request logs, in several countries. See the Cloudflare link in section 11.</p>
 
-<h2 id="e5a">6. Ads</h2>
-<p>The App is free, and it pays for itself with ads from Google AdMob. We plan to show a small banner and optional rewarded videos: you choose to watch a video and receive a bonus. We do not show full-screen ads while you study or play at the practice table. We try to block gambling-related ad categories.</p>
+<h2 id="e5b">6. Free account (optional)</h2>
+<p>You do not need an account to use the App. If you want to keep your progress when you change phones, you can sign in under Profile with the Google account that is already on your phone ("Continue with Google"). You must be 18 or over and accept these terms to sign in.</p>
+<h3>What we store</h3>
+<ul>
+<li>Your e-mail address, your name and the address of your profile picture, which Google sends to Google Firebase Authentication when you sign in with Google. The App shows only your e-mail address (so that you can see which account is signed in) and does not use the name or the picture. We never receive your Google password, and the App does not keep any Google sign-in token on your device after the sign-in is complete.</li>
+<li>An account ID that Firebase creates. When you create an account from the anonymous ID in section 4, the same ID becomes your account ID, so the hands and comments you published stay yours.</li>
+<li>A cloud backup of your progress in Cloud Firestore: lessons finished, points, streak, goals, your profile (nickname, avatar and color), hand-analysis history, table statistics, your list of blocked live-table players and your supporter badge. Nothing else is uploaded, and screenshots are never included.</li>
+<li>Signing in uses Google Sign-In on your device. Google shows the account chooser and receives a sign-in request for this App, as described in Google's own privacy policy. The App sends you no e-mails.</li>
+</ul>
+<h3>How it is used</h3>
+<p>The backup is used only to restore your progress on a device where you sign in, and to merge progress from two devices (the higher score and the union of finished lessons win). We do not use your e-mail for marketing, we do not sell it, and we do not share it with other players or show it to anyone. Signing out keeps your progress on the device and stops the sync. Your e-mail address and backup are kept until you delete the account. Google receives technical data (such as your IP address) when you sign in or sync, as in section 4.</p>
+<p>If you can no longer sign in to your Google account, write to us from that e-mail address and we will help where we can.</p>
+
+<h2 id="e5a">7. Ads</h2>
+<p>The App is free, and it pays for itself with ads from Google AdMob in the phone version. We show an occasional full-screen ad between steps: only after you finish a step you passed, never in the middle of a quiz or practice and never at a table, with a pause of several minutes between ads and a small daily limit. There is also an optional rewarded video that you choose to watch (once a day) to receive a supporter badge. Nothing in the App is locked behind ads. We try to block gambling-related ad categories.</p>
 <p>When ads are shown, Google AdMob and its partners may collect and use your device's advertising ID, IP address, device and app information, and information about how you interact with ads, to deliver and measure ads, to prevent fraud and, where you agree, to personalize ads. If you are in the European Economic Area, the United Kingdom or Switzerland, the App asks for your consent through Google's consent form before it uses identifiers for ads where the law requires it. On iPhone and iPad, the App asks for your permission before tracking, as Apple requires.</p>
 <p>You can reset your advertising ID or opt out of personalized ads in your device settings (on Android: Settings, then Privacy, then Ads).</p>
-<p>These ad features are being introduced in stages. This section applies to the versions of the App that show ads.</p>
+<p>This section applies to the versions of the App that show ads. The web version does not show ads.</p>
 
-<h2 id="e6">7. Your choices and rights</h2>
+<h2 id="e6">8. Your choices and rights</h2>
 <ul>
-<li><b>In the App:</b> you can delete hands and comments you published, report content, block a user, leave a live table at any time, reset your profile and delete all data stored on your device.</li>
+<li><b>In the App:</b> you can delete hands and comments you published, report content, report or block a player at a live table, leave a live table at any time, sign out, delete your account, reset your profile and delete all data stored on your device.</li>
 <li><b>Ads:</b> you can change your consent choice where the App offers it, and reset or opt out of the advertising ID in your device settings.</li>
 <li><b>Your legal rights:</b> depending on where you live (for example under the GDPR, the UK GDPR or the Israeli Privacy Protection Law) you may have the right to access, correct or delete your data, to object to or restrict its use, and to complain to a data protection authority. Write to us and we will answer within 30 days.</li>
 </ul>
-<p>Where the law requires a legal basis: we run the community service to provide a feature you asked for, we keep it secure and moderated for our legitimate interest, and we use ad identifiers where you have agreed or where the law allows it.</p>
+<p>Where the law requires a legal basis: we run the community service, live tables and your account to provide a feature you asked for, we keep them secure and moderated for our legitimate interest, and we use ad identifiers where you have agreed or where the law allows it.</p>
 
-<h2 id="delete">8. Delete your data</h2>
+<h2 id="delete">9. Delete your data</h2>
 <p>Data on your device: use "Delete all data on this device" under Profile, then Privacy and terms, or clear the app's storage in your device settings, or uninstall the App.</p>
 <p>Data in the community: open the hand or comment in the App and tap delete. To ask us to do it, write to <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a> with the subject "Delete my data" and tell us which hand or comment (the text and approximate date). If you can, add the anonymous ID shown under Profile, then Privacy and terms. We delete the content, and the anonymous ID that goes with it, within 30 days. Ratings and counters that no longer connect to a person may remain as totals.</p>
-<p>Live tables: nothing about you is kept on the server after you leave a table and the table empties, except what is saved in your own hand history on your device. To get a new anonymous device ID, delete all data on the device.</p>
-<p><b>How long we keep data.</b> Community content stays until you or we delete it. The anonymous ID stays until you ask us to delete it. We do not keep the content of your screenshots, because they never reach us.</p>
+<p>Live tables: nothing about you is kept on the server after you leave a table and the table empties, except what is saved in your own hand history on your device. Reports are removed automatically after 24 hours and temporary blocks after 1 hour. A private room and its code are deleted when it is empty. To get a new anonymous device ID, delete all data on the device.</p>
+<p>Account: see the next section.</p>
+<p><b>How long we keep data.</b> Your account and cloud backup stay until you delete the account. Community content stays until you or we delete it. The anonymous ID stays until you ask us to delete it. We do not keep the content of your screenshots, because they never reach us.</p>
 
-<h2 id="e8">9. More about privacy</h2>
+<h2 id="delete-account">10. Delete your account</h2>
+<p>You can delete your account and its data at any time, with no need to contact us.</p>
+<h3>In the App</h3>
+<ol>
+<li>Open <b>Profile</b> and find the card <b>Free account</b>.</li>
+<li>Open <b>Delete account</b> and tap <b>Delete account and cloud data</b>. Tap it a second time to confirm, then choose your Google account again when asked.</li>
+</ol>
+<p>You must choose the same Google account that you signed in with. If you choose a different one, nothing is deleted.</p>
+<h3>Without the App</h3>
+<p>If you no longer have the App, write to <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a> from the e-mail address of the Google account you signed in with, with the subject "Delete my account". We will delete the account within 30 days and confirm by e-mail.</p>
+<h3>What is deleted</h3>
+<ul>
+<li>Your account, including your e-mail address, your name and the link to your Google account.</li>
+<li>The cloud backup of your progress.</li>
+<li>The hands you published to the community with this account. Comments you wrote on other people's hands can be deleted on request.</li>
+<li>Progress stored on your own device is not part of the account. It stays on your device until you use "Delete all data on this device" (section 9).</li>
+</ul>
+<p>Deleting the account cannot be undone. Copies in server backups and logs that Google keeps for security are removed on Google's normal schedule.</p>
+
+<h2 id="e8">11. More about privacy</h2>
 <h3>Service providers</h3>
-<p>The App uses Google Firebase (database and anonymous sign-in), Google AdMob (ads), Cloudflare (live tables) and GitHub Pages (update files, see below). Google processes data under its own terms and may do so in countries other than yours, including the United States, under the transfer safeguards Google provides.</p>
+<p>The App uses Google Firebase (database, anonymous sign-in and account sign-in), Google AdMob (ads), Cloudflare (live tables) and GitHub Pages (update files, see below). Google processes data under its own terms and may do so in countries other than yours, including the United States, under the transfer safeguards Google provides.</p>
 <ul>
 <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
 <li><a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and security in Firebase</a></li>
@@ -146,7 +185,7 @@ section[dir="rtl"]{text-align:start}
 <h3>App updates</h3>
 <p>The App can receive small updates to its screens and content without a new install from the store. To do this it asks a public file on GitHub Pages (run by GitHub, Inc.) whether a newer version exists and, if so, downloads it. This is an ordinary web request, so GitHub receives your IP address and basic request details. The App sends no personal data or identifiers with it, and the files are the same for everyone. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
 <h3>Children</h3>
-<p>The App is for people aged 18 and over. It is not directed to children, and we do not knowingly collect data from anyone under 18. If you think a minor used the community or live-table features, write to us and we will delete the content.</p>
+<p>The App is for people aged 18 and over. It is not directed to children, and we do not knowingly collect data from anyone under 18. If you think a minor used the community, live-table or account features, write to us and we will delete the content or the account.</p>
 <h3>Security</h3>
 <p>Connections use HTTPS, and the database has access rules that only allow the actions the App needs. No service is perfectly secure, so please share only what you are comfortable having public.</p>
 <h3>Changes</h3>
@@ -168,18 +207,21 @@ section[dir="rtl"]{text-align:start}
 <li>Do not try to manipulate ratings or views.</li>
 <li>At live tables, use a nickname that is not offensive and has no personal details. Offensive names may be replaced automatically.</li>
 <li>Play fairly at live tables: no colluding with other players, no sharing cards, no sitting in more than one seat at a table, and no automated tools or bots.</li>
-<li>Report content that breaks these rules. Content reported by several users is hidden automatically.</li>
+<li>Report content and players that break these rules. Content reported by several users is hidden automatically, and a player reported by several different players at a live table is renamed or removed from the table for a short time.</li>
+<li>Private rooms are for people you know. Do not post a room code to recruit strangers into a table to cheat, and do not create rooms to avoid a removal.</li>
 <li>Live tables are a free service. We may pause, reset or change them at any time, and the play-money chips have no value and may be reset.</li>
 </ul>
 <h3>4. Your content</h3>
 <p>You keep ownership of what you publish. By publishing, you give us a free, worldwide, non-exclusive license to store and show it in the App for as long as it stays published, and you confirm you have the right to publish it. You can delete it at any time.</p>
 <h3>5. Moderation</h3>
-<p>We may hide or remove content, or block access to the community feature or to live tables, if it breaks these terms or the law, with or without notice.</p>
-<h3>6. Other companies' names</h3>
+<p>We may hide or remove content, or block access to the community feature, live tables or your account, if it breaks these terms or the law, with or without notice.</p>
+<h3>6. Your account</h3>
+<p>A free account is optional. Use only your own Google account. You are responsible for what happens under your account. You can delete it at any time (see "Delete your account" above).</p>
+<h3>7. Other companies' names</h3>
 <p>ClubGG, GGPoker, PokerStars and other names are trademarks of their owners. The App is not connected to them and is not endorsed by them. Reading a screenshot from a poker app is a convenience for learning, and the result can contain mistakes that you can correct.</p>
-<h3>7. No warranty and limits of liability</h3>
+<h3>8. No warranty and limits of liability</h3>
 <p>The App is provided "as is", without promises of accuracy, availability or fitness for a purpose. To the extent the law allows, we are not liable for any loss, including losses from poker, that results from using the App or relying on its content.</p>
-<h3>8. Governing law and changes</h3>
+<h3>9. Governing law and changes</h3>
 <p>These terms are governed by the laws of the State of Israel, and the competent courts in Israel have jurisdiction, without limiting any consumer rights you have by law where you live. We may update these terms. Using the App after an update means you accept it. Questions: <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a>.</p>
 </main>
 
@@ -191,11 +233,11 @@ section[dir="rtl"]{text-align:start}
 <div class="box">
 <b>בקצרה</b>
 <ul>
-<li>האפליקציה חינמית. היא נתמכת בפרסומות: באנר קטן וסרטונים שאתה בוחר לצפות בהם תמורת בונוס.</li>
-<li>ההתקדמות, הפרופיל והיסטוריית הידיים שלך נשארים במכשיר שלך. אין חשבונות, סיסמאות או הרשמה באימייל.</li>
+<li>האפליקציה חינמית. היא נתמכת בפרסומות: פרסומת מדי פעם בין שלבים וסרטון אופציונלי שאתה בוחר לצפות בו תמורת תג תומך.</li>
+<li>ההתקדמות, הפרופיל והיסטוריית הידיים שלך נשארים במכשיר שלך. חשבון חינמי הוא אופציונלי: אם תיכנס עם Google, יישמר גם גיבוי של ההתקדמות בענן כדי שתוכל להמשיך במכשיר אחר.</li>
 <li>צילומי מסך שאתה בוחר לניתוח יד נקראים במכשיר שלך. הם לא מועלים לשום מקום.</li>
 <li>ידיים בקהילה הן פומביות. משותף רק מה שאתה בוחר לפרסם: היד, ההערה, הכינוי או "אנונימי", ציונים ותגובות.</li>
-<li>שולחנות ציבוריים חיים (לא חובה) משחקים בצ'יפים של כסף דמה בלבד. הכינוי, האווטאר ומזהה מכשיר אנונימי אקראי נשלחים לשרת המשחק שלנו, ושחקנים אחרים בשולחן רואים את הכינוי והאווטאר שלך.</li>
+<li>שולחנות חיים (לא חובה, ציבוריים או פרטיים עם קוד) משחקים בצ'יפים של כסף דמה בלבד. הכינוי, האווטאר ומזהה מכשיר אנונימי אקראי נשלחים לשרת המשחק שלנו, ושחקנים אחרים בשולחן רואים את הכינוי והאווטאר שלך. אפשר לדווח על שחקן או לחסום אותו.</li>
 <li>אנחנו לא מוכרים מידע אישי. האפליקציה מיועדת לגיל 18 ומעלה. היא ללימוד בלבד וללא הימורים בכסף אמיתי.</li>
 </ul>
 </div>
@@ -206,9 +248,11 @@ section[dir="rtl"]{text-align:start}
 <li><a href="#h3">צילומי מסך</a></li>
 <li><a href="#h4">ידיים מהקהילה</a></li>
 <li><a href="#h5">שולחנות חיים</a></li>
+<li><a href="#h5b">חשבון חינמי</a></li>
 <li><a href="#h5a">פרסומות</a></li>
 <li><a href="#h6">הבחירות והזכויות שלך</a></li>
 <li><a href="#delete-he">מחיקת מידע</a></li>
+<li><a href="#delete-account-he">מחיקת חשבון</a></li>
 <li><a href="#h8">עוד על פרטיות</a></li>
 <li><a href="#terms-he">תנאי שימוש</a></li>
 </ul>
@@ -217,7 +261,7 @@ section[dir="rtl"]{text-align:start}
 <p>"פרירול אקדמי · Freeroll Academy" ("האפליקציה") היא אפליקציה חינמית ללימוד פוקר שמפעיל מפתח עצמאי בישראל, המכונה כאן "Freeroll Academy" או "אנחנו". אנחנו קובעים איך משתמשים במידע שמתואר כאן. אפשר ליצור קשר בכתובת <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a>.</p>
 
 <h2 id="h2">2. מידע שנשאר במכשיר שלך</h2>
-<p>הדברים הבאים נשמרים רק במכשיר שלך, באחסון המקומי של האפליקציה: שלבים שסיימת, נקודות ורצף, הגדרות ושפה, הפרופיל שלך (שם, אווטאר וצבע), היסטוריית ניתוחי הידיים והסטטיסטיקה בשולחן. אנחנו לא מקבלים את המידע הזה ולא יכולים לראות אותו, מלבד מה שאתה בוחר לשלוח כשאתה משתמש בידיים מהקהילה (סעיף 4) או בשולחנות חיים (סעיף 5), כמו הכינוי והאווטאר שלך. הוא נמחק כשאתה מנקה את נתוני האפליקציה, לוחץ על "מחק את כל הנתונים במכשיר" באפליקציה או מסיר אותה.</p>
+<p>הדברים הבאים נשמרים רק במכשיר שלך, באחסון המקומי של האפליקציה: שלבים שסיימת, נקודות ורצף, הגדרות ושפה, הפרופיל שלך (שם, אווטאר וצבע), היסטוריית ניתוחי הידיים והסטטיסטיקה בשולחן. אנחנו לא מקבלים את המידע הזה ולא יכולים לראות אותו, מלבד מה שאתה בוחר לשלוח כשאתה משתמש בידיים מהקהילה (סעיף 4), בשולחנות חיים (סעיף 5) או בחשבון חינמי (סעיף 6), כמו הכינוי והאווטאר שלך. הוא נמחק כשאתה מנקה את נתוני האפליקציה, לוחץ על "מחק את כל הנתונים במכשיר" באפליקציה או מסיר אותה.</p>
 <p>"קוד גיבוי" יוצר קוד על המסך שלך כדי שתוכל להעביר את ההתקדמות למכשיר אחר בעצמך. אנחנו לא רואים את הקוד.</p>
 
 <h2 id="h3">3. צילומי מסך וניתוח יד</h2>
@@ -236,46 +280,83 @@ section[dir="rtl"]{text-align:start}
 <h3>מה אחרים רואים</h3>
 <p>כל מה שאתה מפרסם גלוי לכל משתמשי האפליקציה. אל תכתוב פרטים אישיים (שם אמיתי, טלפון, כתובת, חשבונות ברשתות חברתיות), שמות של שחקנים אחרים או קישורים. תוכן שמפר את <a href="#terms-he">כללי הקהילה</a> עלול להיות מוסתר או מוסר.</p>
 <h3>מידע טכני</h3>
-<p>Google, כספק השירות שלנו, מקבלת מידע טכני כשהאפליקציה מתחברת, כמו כתובת IP, פרטי מכשיר ואפליקציה ויומני בקשות, כדי שהשירות יעבוד ויישאר מאובטח. הקישורים של Google נמצאים בסעיף 9.</p>
+<p>Google, כספק השירות שלנו, מקבלת מידע טכני כשהאפליקציה מתחברת, כמו כתובת IP, פרטי מכשיר ואפליקציה ויומני בקשות, כדי שהשירות יעבוד ויישאר מאובטח. הקישורים של Google נמצאים בסעיף 11.</p>
 
 <h2 id="h5">5. שולחנות חיים (לא חובה)</h2>
-<p>כשאתה פותח "שולחנות ציבוריים", האפליקציה מתחברת בחיבור מוצפן (HTTPS ו־WSS) לשרת משחק שאנחנו מפעילים ב־Cloudflare Workers (Cloudflare, Inc.). בשולחנות החיים משחקים בצ'יפים של כסף דמה בלבד. אין להם ערך כספי ואי אפשר לקנות אותם, למכור אותם או למשוך אותם.</p>
+<p>כשאתה פותח "שולחנות ציבוריים" או חדר פרטי, האפליקציה מתחברת בחיבור מוצפן (HTTPS ו־WSS) לשרת משחק שאנחנו מפעילים ב־Cloudflare Workers (Cloudflare, Inc.). בשולחנות החיים משחקים בצ'יפים של כסף דמה בלבד. אין להם ערך כספי ואי אפשר לקנות אותם, למכור אותם או למשוך אותם.</p>
 <h3>מה נשלח ונשמר</h3>
 <ul>
 <li>הכינוי, האווטאר והצבע שלך. הם באים מהפרופיל שלך במכשיר. אם לא קבעת כינוי, האפליקציה בוחרת כינוי כמו "Player123". שמות שמכילים מילים פוגעניות מוחלפים אוטומטית.</li>
 <li>מזהה מכשיר אנונימי אקראי. הוא נוצר בפעם הראשונה שאתה פותח את השולחנות החיים, נשמר במכשיר שלך ונפרד מהמזהה של הקהילה בסעיף 4. הוא מזהה את המושב שלך כדי שתוכל להתחבר מחדש לאותו שולחן. הוא לא מחובר לשם, לאימייל או למספר טלפון שלך.</li>
 <li>הפעולות שלך בשולחן (פרישה, צ'ק, קול, העלאה, ישיבה בחוץ, יציאה) והצ'יפים שלך.</li>
-<li>מידע טכני, כמו כתובת ה־IP שלך. השרת משתמש בה רק כדי להגביל כמה חיבורים אפשר לפתוח מכתובת אחת. היא לא נכתבת למידע השמור של השולחן.</li>
+<li>אם אתה יוצר חדר פרטי או מצטרף אליו: קוד החדר שהקלדת או יצרת. הקוד הוא הדבר היחיד שמכניס אנשים, ולכן שתף אותו רק עם מי שאתה רוצה שישב איתך. חדרים פרטיים לא מופיעים באף רשימה, אפשר לכבות בהם בוטים, והם נמחקים כשכולם עזבו או אחרי 30 דקות בלי אף אחד יושב.</li>
+<li>דיווחים משחקנים אחרים (ראה "דיווח וחסימה" בהמשך), אם יש.</li>
+<li>מידע טכני, כמו כתובת ה־IP שלך. השרת משתמש בה רק כדי להגביל כמה חיבורים אפשר לפתוח מכתובת אחת (וכמה חדרים פרטיים אפשר ליצור מכתובת אחת) וכדי לספור דיווחים. היא לא נכתבת למידע השמור של השולחן.</li>
 </ul>
 <p>השרת שומר את מצב השולחן (מושבים, כינויים, צ'יפים והיד הנוכחית) רק כל עוד יושב בו לפחות שחקן אמיתי אחד, כדי שניתוק קצר לא יסיים לך את היד. כשהשחקן האמיתי האחרון עוזב, המצב נמחק. אנחנו לא שומרים בשרת היסטוריית ידיים. הידיים ששיחקת נשמרות רק במכשיר שלך, בהיסטוריית הידיים.</p>
 <h3>מה שחקנים אחרים רואים</h3>
 <p>שחקנים באותו שולחן רואים את הכינוי, האווטאר, כמות הצ'יפים והפעולות שלך, ואת הקלפים שלך בהצגה בסוף היד כשכללי המשחק חושפים אותם. אין צ'אט. אל תשתמש בשם האמיתי שלך או בפרטים אישיים אחרים ככינוי. הקלפים מחולקים ונשמרים בשרת, ושחקן לא מקבל את הקלפים הסגורים של שחקן אחר. מושבים פנויים יכולים להתמלא בבוטים, והם תמיד מסומנים "BOT".</p>
+<h3>דיווח וחסימה</h3>
+<p>בשולחן חי אפשר ללחוץ על שחקן אמיתי אחר ולדווח על הכינוי או על ההתנהגות שלו, או לחסום אותו. חסימה נשמרת רק במכשיר שלך (כמזהה השולחן הציבורי האקראי של אותו שחקן, עד 100 שחקנים), מסתירה ממך את הכינוי שלו ולא נשלחת אלינו. דיווח נשלח לשרת המשחק יחד עם הסיבה שבחרת. כדי לספור כל מדווח פעם אחת, השרת שומר ליד הדיווח גיבוב חד־כיווני עם מלח של כתובת ה־IP של המדווח (לא את הכתובת עצמה). דיווחים נשמרים עד 24 שעות. כששני שחקנים שונים מדווחים על אותו שחקן, הכינוי שלו מוחלף בכינוי כללי. כשלושה שחקנים מדווחים, השחקן מוסר מהשולחן ולא יכול לשבת באף שולחן במשך שעה (גם החסימה הזמנית נשמרת כגיבוב עם מלח). זה קורה אוטומטית. אין צ'אט, ולכן אנחנו לא קוראים שיחות, ואף אדם לא מסתכל בדיווחים שלך אלא אם תכתוב לנו.</p>
 <h3>ספק שירות</h3>
-<p>Cloudflare מפעילה עבורנו את החיבור כספק שירות, ועשויה לעבד מידע טכני, כמו כתובות IP ויומני בקשות, בכמה מדינות. הקישור של Cloudflare נמצא בסעיף 9.</p>
+<p>Cloudflare מפעילה עבורנו את החיבור כספק שירות, ועשויה לעבד מידע טכני, כמו כתובות IP ויומני בקשות, בכמה מדינות. הקישור של Cloudflare נמצא בסעיף 11.</p>
 
-<h2 id="h5a">6. פרסומות</h2>
-<p>האפליקציה חינמית ומממנת את עצמה בעזרת פרסומות של Google AdMob. אנחנו מתכננים להציג באנר קטן וסרטוני בונוס אופציונליים: אתה בוחר לצפות בסרטון ומקבל בונוס. אנחנו לא מציגים פרסומות במסך מלא בזמן שאתה לומד או משחק בשולחן האימון. אנחנו משתדלים לחסום קטגוריות פרסום של הימורים.</p>
+<h2 id="h5b">6. חשבון חינמי (לא חובה)</h2>
+<p>אין צורך בחשבון כדי להשתמש באפליקציה. אם אתה רוצה לשמור את ההתקדמות כשאתה מחליף טלפון, אפשר להיכנס תחת פרופיל עם חשבון Google שכבר נמצא בטלפון ("המשך עם Google"). כדי להיכנס צריך להיות בן 18 ומעלה ולאשר את התנאים.</p>
+<h3>מה נשמר</h3>
+<ul>
+<li>כתובת האימייל שלך, השם שלך וכתובת תמונת הפרופיל, ש־Google שולחת ל־Google Firebase Authentication כשאתה נכנס עם Google. האפליקציה מציגה רק את כתובת האימייל (כדי שתראה באיזה חשבון אתה מחובר) ולא משתמשת בשם ובתמונה. אנחנו לא מקבלים את הסיסמה של Google, והאפליקציה לא שומרת במכשיר שלך אישור כניסה של Google אחרי שהכניסה הושלמה.</li>
+<li>מזהה חשבון ש־Firebase יוצרת. כשאתה יוצר חשבון מהמזהה האנונימי שבסעיף 4, אותו מזהה הופך למזהה החשבון, ולכן הידיים והתגובות שפרסמת נשארות שלך.</li>
+<li>גיבוי בענן של ההתקדמות ב־Cloud Firestore: שלבים שהושלמו, נקודות, רצף, יעדים, הפרופיל שלך (כינוי, אווטאר וצבע), היסטוריית ניתוחי הידיים, סטטיסטיקת השולחן, רשימת השחקנים החסומים בשולחנות החיים ותג התומך. שום דבר אחר לא מועלה, וצילומי מסך אף פעם לא נכללים.</li>
+<li>הכניסה נעשית באמצעות Google Sign-In במכשיר שלך. Google מציגה את בחירת החשבון ומקבלת בקשת כניסה עבור האפליקציה, כמתואר במדיניות הפרטיות של Google עצמה. האפליקציה לא שולחת לך אימיילים.</li>
+</ul>
+<h3>איך משתמשים במידע</h3>
+<p>הגיבוי משמש רק כדי לשחזר את ההתקדמות במכשיר שבו אתה מתחבר ולמזג התקדמות משני מכשירים (הציון הגבוה יותר ואיחוד השלבים שהושלמו מנצחים). אנחנו לא משתמשים באימייל שלך לשיווק, לא מוכרים אותו, לא משתפים אותו עם שחקנים אחרים ולא מציגים אותו לאף אחד. יציאה מהחשבון משאירה את ההתקדמות במכשיר ומפסיקה את הסנכרון. כתובת האימייל והגיבוי נשמרים עד שתמחק את החשבון. Google מקבלת מידע טכני (כמו כתובת IP) כשאתה מתחבר או מסנכרן, כמו בסעיף 4.</p>
+<p>אם אינך יכול להיכנס יותר לחשבון ה־Google שלך, כתוב לנו מכתובת האימייל הזו ונעזור ככל שנוכל.</p>
+
+<h2 id="h5a">7. פרסומות</h2>
+<p>האפליקציה חינמית ומממנת את עצמה בעזרת פרסומות של Google AdMob בגרסת הטלפון. אנחנו מציגים לפעמים פרסומת במסך מלא בין שלבים: רק אחרי שלב שעברת, אף פעם לא באמצע מבחן או תרגול ולא בשולחן, עם הפסקה של כמה דקות בין פרסומות ועם הגבלה יומית קטנה. יש גם סרטון בונוס אופציונלי שאתה בוחר לצפות בו (פעם ביום) כדי לקבל תג תומך. שום דבר באפליקציה לא ננעל מאחורי פרסומות. אנחנו משתדלים לחסום קטגוריות פרסום של הימורים.</p>
 <p>כשמוצגות פרסומות, Google AdMob ושותפיה עשויות לאסוף ולהשתמש במזהה הפרסום של המכשיר, בכתובת ה־IP, במידע על המכשיר והאפליקציה ובמידע על האינטראקציה שלך עם הפרסומות, כדי להציג ולמדוד פרסומות, למנוע הונאות ובהסכמתך גם כדי להתאים פרסומות אישית. אם אתה באזור הכלכלי האירופי, בבריטניה או בשווייץ, האפליקציה מבקשת את הסכמתך בטופס ההסכמה של Google לפני שהיא משתמשת במזהים לפרסומות, כשהחוק דורש זאת. ב־iPhone וב־iPad האפליקציה מבקשת את רשותך לפני מעקב, כנדרש על ידי Apple.</p>
 <p>אפשר לאפס את מזהה הפרסום או לבטל פרסום מותאם אישית בהגדרות המכשיר (באנדרואיד: הגדרות, פרטיות, מודעות).</p>
-<p>יכולות הפרסום מוטמעות בשלבים. הסעיף הזה חל על גרסאות האפליקציה שמציגות פרסומות.</p>
+<p>הסעיף הזה חל על גרסאות האפליקציה שמציגות פרסומות. גרסת האינטרנט לא מציגה פרסומות.</p>
 
-<h2 id="h6">7. הבחירות והזכויות שלך</h2>
+<h2 id="h6">8. הבחירות והזכויות שלך</h2>
 <ul>
-<li><b>באפליקציה:</b> אפשר למחוק ידיים ותגובות שפרסמת, לדווח על תוכן, לחסום משתמש, לעזוב שולחן חי בכל רגע, לאפס את הפרופיל ולמחוק את כל המידע ששמור במכשיר.</li>
+<li><b>באפליקציה:</b> אפשר למחוק ידיים ותגובות שפרסמת, לדווח על תוכן, לדווח על שחקן בשולחן חי או לחסום אותו, לעזוב שולחן חי בכל רגע, לצאת מהחשבון, למחוק את החשבון, לאפס את הפרופיל ולמחוק את כל המידע ששמור במכשיר.</li>
 <li><b>פרסומות:</b> אפשר לשנות את בחירת ההסכמה במקום שבו האפליקציה מציעה זאת, ולאפס או לבטל את מזהה הפרסום בהגדרות המכשיר.</li>
 <li><b>הזכויות שלך לפי חוק:</b> בהתאם למקום מגוריך (למשל לפי ה־GDPR, ה־GDPR הבריטי או חוק הגנת הפרטיות בישראל) ייתכן שיש לך זכות לעיין במידע, לתקן אותו או למחוק אותו, להתנגד לשימוש בו או להגביל אותו, ולהגיש תלונה לרשות להגנת מידע. כתוב לנו ונענה בתוך 30 יום.</li>
 </ul>
-<p>כשהחוק דורש בסיס משפטי: אנחנו מפעילים את שירות הקהילה כדי לספק לך יכולת שביקשת, שומרים עליו מאובטח ומפוקח מתוך אינטרס לגיטימי, ומשתמשים במזהי פרסום כשהסכמת או כשהחוק מתיר.</p>
+<p>כשהחוק דורש בסיס משפטי: אנחנו מפעילים את שירות הקהילה, השולחנות החיים והחשבון כדי לספק לך יכולת שביקשת, שומרים עליהם מאובטחים ומפוקחים מתוך אינטרס לגיטימי, ומשתמשים במזהי פרסום כשהסכמת או כשהחוק מתיר.</p>
 
-<h2 id="delete-he">8. מחיקת מידע</h2>
+<h2 id="delete-he">9. מחיקת מידע</h2>
 <p>מידע במכשיר: לחץ על "מחק את כל הנתונים במכשיר" תחת פרופיל, ואז פרטיות ותנאים, או נקה את אחסון האפליקציה בהגדרות המכשיר, או הסר את האפליקציה.</p>
 <p>מידע בקהילה: פתח את היד או התגובה באפליקציה ולחץ על מחיקה. כדי לבקש מאיתנו לעשות זאת, כתוב ל־<a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a> עם הנושא "מחיקת מידע" וכתוב לנו איזו יד או תגובה (הטקסט והתאריך בערך). אם אפשר, צרף את המזהה האנונימי שמוצג תחת פרופיל, ואז פרטיות ותנאים. נמחק את התוכן ואת המזהה האנונימי שמשויך אליו בתוך 30 יום. ציונים ומוני צפיות שכבר לא מקושרים לאדם עשויים להישאר כסכומים.</p>
-<p>שולחנות חיים: אחרי שעזבת שולחן והוא התרוקן, לא נשאר עליך מידע בשרת, מלבד מה שנשמר בהיסטוריית הידיים שלך במכשיר. כדי לקבל מזהה מכשיר אנונימי חדש, מחק את כל הנתונים במכשיר.</p>
-<p><b>כמה זמן אנחנו שומרים מידע.</b> תוכן בקהילה נשאר עד שאתה או אנחנו מוחקים אותו. המזהה האנונימי נשאר עד שתבקש מאיתנו למחוק אותו. אנחנו לא שומרים את תוכן צילומי המסך שלך, כי הם לא מגיעים אלינו.</p>
+<p>שולחנות חיים: אחרי שעזבת שולחן והוא התרוקן, לא נשאר עליך מידע בשרת, מלבד מה שנשמר בהיסטוריית הידיים שלך במכשיר. דיווחים נמחקים אוטומטית אחרי 24 שעות וחסימות זמניות אחרי שעה. חדר פרטי והקוד שלו נמחקים כשהוא מתרוקן. כדי לקבל מזהה מכשיר אנונימי חדש, מחק את כל הנתונים במכשיר.</p>
+<p>חשבון: ראה את הסעיף הבא.</p>
+<p><b>כמה זמן אנחנו שומרים מידע.</b> החשבון והגיבוי בענן נשארים עד שתמחק את החשבון. תוכן בקהילה נשאר עד שאתה או אנחנו מוחקים אותו. המזהה האנונימי נשאר עד שתבקש מאיתנו למחוק אותו. אנחנו לא שומרים את תוכן צילומי המסך שלך, כי הם לא מגיעים אלינו.</p>
 
-<h2 id="h8">9. עוד על פרטיות</h2>
+<h2 id="delete-account-he">10. מחיקת חשבון</h2>
+<p>אפשר למחוק את החשבון ואת המידע שלו בכל עת, בלי לפנות אלינו.</p>
+<h3>באפליקציה</h3>
+<ol>
+<li>פתח <b>פרופיל</b> ומצא את הכרטיס <b>חשבון חינמי</b>.</li>
+<li>פתח <b>מחיקת חשבון</b> ולחץ <b>מחיקת החשבון והנתונים בענן</b>. לחץ עליו פעם שנייה כדי לאשר, ואז בחר שוב את חשבון ה־Google שלך כשתתבקש.</li>
+</ol>
+<p>צריך לבחור את אותו חשבון Google שנכנסת איתו. אם תבחר חשבון אחר, שום דבר לא יימחק.</p>
+<h3>בלי האפליקציה</h3>
+<p>אם כבר אין לך את האפליקציה, כתוב ל־<a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a> מכתובת האימייל של חשבון ה־Google שנכנסת איתו, עם הנושא "מחיקת חשבון". נמחק את החשבון בתוך 30 יום ונאשר באימייל.</p>
+<h3>מה נמחק</h3>
+<ul>
+<li>החשבון שלך, כולל כתובת האימייל, השם והקישור לחשבון ה־Google שלך.</li>
+<li>הגיבוי של ההתקדמות בענן.</li>
+<li>הידיים שפרסמת בקהילה עם החשבון הזה. תגובות שכתבת על ידיים של אחרים אפשר למחוק לפי בקשה.</li>
+<li>ההתקדמות ששמורה במכשיר שלך אינה חלק מהחשבון. היא נשארת במכשיר עד שתלחץ "מחק את כל הנתונים במכשיר" (סעיף 9).</li>
+</ul>
+<p>אי אפשר לבטל מחיקת חשבון. עותקים בגיבויי שרת וביומנים ש־Google שומרת לצורכי אבטחה נמחקים לפי לוח הזמנים הרגיל של Google.</p>
+
+<h2 id="h8">11. עוד על פרטיות</h2>
 <h3>ספקי שירות</h3>
-<p>האפליקציה משתמשת ב־Google Firebase (מסד נתונים והתחברות אנונימית), ב־Google AdMob (פרסומות), ב־Cloudflare (שולחנות חיים) וב־GitHub Pages (קבצי עדכון, ראה בהמשך). Google מעבדת מידע לפי התנאים שלה, ועשויה לעשות זאת במדינות אחרות מהמדינה שלך, כולל ארצות הברית, תחת אמצעי ההגנה להעברת מידע ש־Google מספקת.</p>
+<p>האפליקציה משתמשת ב־Google Firebase (מסד נתונים, התחברות אנונימית והתחברות לחשבון), ב־Google AdMob (פרסומות), ב־Cloudflare (שולחנות חיים) וב־GitHub Pages (קבצי עדכון, ראה בהמשך). Google מעבדת מידע לפי התנאים שלה, ועשויה לעשות זאת במדינות אחרות מהמדינה שלך, כולל ארצות הברית, תחת אמצעי ההגנה להעברת מידע ש־Google מספקת.</p>
 <ul>
 <li><a href="https://policies.google.com/privacy" rel="noopener">מדיניות הפרטיות של Google</a></li>
 <li><a href="https://firebase.google.com/support/privacy" rel="noopener">פרטיות ואבטחה ב־Firebase</a></li>
@@ -285,7 +366,7 @@ section[dir="rtl"]{text-align:start}
 <h3>עדכוני אפליקציה</h3>
 <p>האפליקציה יכולה לקבל עדכונים קטנים למסכים ולתוכן שלה בלי התקנה חדשה מהחנות. לשם כך היא פונה לקובץ ציבורי ב־GitHub Pages (שמופעל על ידי GitHub, Inc.) ובודקת אם יש גרסה חדשה יותר, ואם כן מורידה אותה. זו בקשת אינטרנט רגילה, ולכן GitHub מקבלת את כתובת ה־IP שלך ופרטים בסיסיים על הבקשה. האפליקציה לא שולחת איתה מידע אישי או מזהים, והקבצים זהים לכולם. ראה את <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">הצהרת הפרטיות של GitHub</a>.</p>
 <h3>ילדים</h3>
-<p>האפליקציה מיועדת לבני 18 ומעלה. היא לא מופנית לילדים, ואנחנו לא אוספים ביודעין מידע מאנשים מתחת לגיל 18. אם אתה חושב שקטין השתמש באפשרות הקהילה או בשולחנות החיים, כתוב לנו ונמחק את התוכן.</p>
+<p>האפליקציה מיועדת לבני 18 ומעלה. היא לא מופנית לילדים, ואנחנו לא אוספים ביודעין מידע מאנשים מתחת לגיל 18. אם אתה חושב שקטין השתמש באפשרות הקהילה, בשולחנות החיים או בחשבון, כתוב לנו ונמחק את התוכן או את החשבון.</p>
 <h3>אבטחה</h3>
 <p>החיבורים משתמשים ב־HTTPS, ולמסד הנתונים יש כללי גישה שמאפשרים רק את הפעולות שהאפליקציה צריכה. אין שירות מאובטח לחלוטין, ולכן שתף רק מה שנוח לך שיהיה פומבי.</p>
 <h3>שינויים</h3>
@@ -307,18 +388,21 @@ section[dir="rtl"]{text-align:start}
 <li>אסור לנסות לתמרן ציונים או צפיות.</li>
 <li>בשולחנות חיים, השתמשו בכינוי שאינו פוגעני ואין בו פרטים אישיים. שמות פוגעניים עלולים להיות מוחלפים אוטומטית.</li>
 <li>שחקו בהגינות בשולחנות חיים: בלי תיאום עם שחקנים אחרים, בלי שיתוף קלפים, בלי לשבת ביותר ממושב אחד בשולחן ובלי כלים אוטומטיים או בוטים.</li>
-<li>דווחו על תוכן שמפר את הכללים. תוכן שמספר משתמשים דיווחו עליו מוסתר אוטומטית.</li>
+<li>דווחו על תוכן ועל שחקנים שמפרים את הכללים. תוכן שמספר משתמשים דיווחו עליו מוסתר אוטומטית, ושחקן שכמה שחקנים שונים דיווחו עליו בשולחן חי מקבל כינוי חדש או מוסר מהשולחן לזמן קצר.</li>
+<li>חדרים פרטיים מיועדים לאנשים שאתה מכיר. אל תפרסם קוד חדר כדי לגייס זרים לשולחן כדי לרמות, ואל תיצור חדרים כדי לעקוף הסרה.</li>
 <li>השולחנות החיים הם שירות חינמי. אנחנו רשאים להשהות אותם, לאפס אותם או לשנות אותם בכל עת, והצ'יפים של כסף דמה חסרי ערך וייתכן שיאופסו.</li>
 </ul>
 <h3>4. התוכן שלך</h3>
 <p>הבעלות על מה שאתה מפרסם נשארת שלך. בפרסום אתה נותן לנו רישיון חינמי, עולמי ושאינו בלעדי לשמור ולהציג אותו באפליקציה כל עוד הוא מפורסם, ומאשר שיש לך זכות לפרסם אותו. אפשר למחוק אותו בכל עת.</p>
 <h3>5. פיקוח</h3>
-<p>אנחנו רשאים להסתיר או להסיר תוכן, או לחסום גישה לאפשרות הקהילה או לשולחנות החיים, אם הוא מפר את התנאים או את החוק, עם הודעה או בלעדיה.</p>
-<h3>6. שמות של חברות אחרות</h3>
+<p>אנחנו רשאים להסתיר או להסיר תוכן, או לחסום גישה לאפשרות הקהילה, לשולחנות החיים או לחשבון שלך, אם הוא מפר את התנאים או את החוק, עם הודעה או בלעדיה.</p>
+<h3>6. החשבון שלך</h3>
+<p>חשבון חינמי הוא אופציונלי. השתמש רק בחשבון ה־Google שלך. אתה אחראי למה שקורה בחשבון שלך. אפשר למחוק אותו בכל עת (ראה "מחיקת חשבון" למעלה).</p>
+<h3>7. שמות של חברות אחרות</h3>
 <p>ClubGG, GGPoker, PokerStars ושמות אחרים הם סימנים מסחריים של בעליהם. האפליקציה אינה קשורה אליהם ואינה מאושרת על ידם. קריאת צילום מסך מאפליקציית פוקר היא נוחות ללימוד, והתוצאה עלולה להכיל טעויות שאפשר לתקן.</p>
-<h3>7. ללא אחריות והגבלת אחריות</h3>
+<h3>8. ללא אחריות והגבלת אחריות</h3>
 <p>האפליקציה ניתנת "כמות שהיא", בלי הבטחה לדיוק, לזמינות או להתאמה למטרה מסוימת. במידה שהחוק מתיר, אנחנו לא אחראים להפסד כלשהו, כולל הפסדים בפוקר, שנובע משימוש באפליקציה או מהסתמכות על התוכן שלה.</p>
-<h3>8. דין חל ושינויים</h3>
+<h3>9. דין חל ושינויים</h3>
 <p>על התנאים חלים דיני מדינת ישראל, ולבתי המשפט המוסמכים בישראל הסמכות, בלי לפגוע בזכויות צרכן שיש לך לפי חוק במקום מגוריך. אנחנו רשאים לעדכן את התנאים. המשך שימוש באפליקציה אחרי עדכון מהווה הסכמה לו. שאלות: <a href="mailto:Chaysn11@gmail.com">Chaysn11@gmail.com</a>.</p>
 </main>
 
@@ -336,8 +420,8 @@ function set(l,push){
 var h=(location.hash||"").replace("#","");
 var pref=h==="he"||h==="en"?h:((navigator.language||"en").slice(0,2)==="he"?"he":"en");
 // anchors inside a section keep the language of that section
-if(/^(h\d|delete-he|terms-he)$/.test(h))pref="he";
-if(/^(e\d|delete|terms-en)$/.test(h))pref="en";
+if(/^(h\d\w*|delete-account-he|delete-he|terms-he)$/.test(h))pref="he";
+if(/^(e\d\w*|delete-account|delete|terms-en)$/.test(h))pref="en";
 set(pref,false);
 be.onclick=function(){set("en",true)};bh.onclick=function(){set("he",true)};
 if(h&&h!=="he"&&h!=="en"&&document.getElementById(h)){setTimeout(function(){document.getElementById(h).scrollIntoView()},0)}
